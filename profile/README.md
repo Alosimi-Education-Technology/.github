@@ -1,6 +1,10 @@
 # Alaosimi Education & Technology
 
-**An independent education and technology initiative within the M.GH.AL technology ecosystem.**
+<p align="center">
+  <img src="../assets/brand/organization-logo.svg" alt="Alaosimi Education & Technology logo" width="160" />
+</p>
+
+<p align="center"><strong>An independent education and technology initiative within the M.GH.AL technology ecosystem.</strong></p>
 
 Founded by **Mohammed Ghaleb Alaosimi**, Alaosimi Education & Technology focuses on designing and engineering practical digital solutions for education, academic operations, and technology-enabled learning.
 
