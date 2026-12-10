@@ -114,6 +114,14 @@ Full-Stack Developer | Software Engineer | IT Student
 - **Instagram:** https://www.instagram.com/q_v94/
 - **TikTok:** https://www.tiktok.com/@m.gh.al.2006
 
+## M.GH.AL Organizations | منظمات المنظومة
+
+Alosimi Education & Technology is the education and technology organization within the M.GH.AL ecosystem. The ecosystem also includes a separate business-software organization:
+
+- **[Alaosimi Business Systems](https://github.com/M-GH-AL-Business-Systems)** — business software, ERP, retail, and enterprise operations.
+- **[M.GH.AL GitHub Profile](https://github.com/mghalaosimi-web)** — the founder's professional profile and broader project portfolio.
+- **[Official Website](https://mghalaosimi-web.vercel.app)** — portfolio and professional information.
+
 ## M.GH.AL Technology Ecosystem | منظومة M.GH.AL
 
 Alosimi Education & Technology is part of the wider M.GH.AL Technology Ecosystem. Each project retains its own identity and documented scope. Organization membership alone does not establish exclusive ownership of third-party code, assets, or contributions.
