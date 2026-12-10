@@ -35,25 +35,13 @@ The following exact Git blob SHA matches were observed across the three academic
 
 These matches establish substantial copied/shared repository content. They do not, by themselves, establish whether the repositories are intended forks, historical copies, parallel deployments, or distinct products. No repository was renamed, archived, deleted, or merged during this audit.
 
-## Security and data-handling findings
+## Security and data-handling review boundary
 
-### High-priority exposed credentials in documentation
+The repository review identified configuration and documentation items that require a separate owner-only security remediation process. Sensitive values and exact exposure details are intentionally excluded from this public portfolio overview. Do not treat this document as a security clearance or production-readiness assessment.
 
-The tracked `ALMANAR_PROJECT_CONTEXT.md` contains hard-coded authentication bypass information and default account credentials. The file is present in all three academic-system repositories listed above. Treat any still-valid values as compromised. Rotate or revoke them, inspect the relevant authentication implementation and deployment environments, and remove the exposed material from tracked documentation and Git history through an approved remediation process.
+CampusOS documentation distinguishes secure storage for selected secrets from its SQLite database file; the repository's architecture guidance states that the SQLite file is not encrypted at rest and SQLCipher is not currently included in the declared dependencies.
 
-### Potential private Web Push key exposure
-
-The tracked `backend/.env.example` in the same three repositories contains a populated `PRIVATE_VAPID_KEY` field rather than a placeholder. Treat it as potentially compromised until verified. If it corresponds to an active key pair, rotate the private key and reissue the associated public key/configuration as appropriate. Do not publish the private value in documentation or issue comments.
-
-These findings are recorded without reproducing the credential values. This audit did not rotate credentials, change environment configuration, rewrite Git history, or modify production systems.
-
-### CampusOS database encryption status
-
-The declared dependencies include `sqflite` and `flutter_secure_storage`, but do not include SQLCipher. The repository's own architecture guidance states that the SQLite database file is not encrypted at rest. Secure storage protects selected secrets; it does not encrypt the SQLite database. The README summary has been corrected to avoid describing the database itself as encrypted or secure.
-
-### CipherSphere security scope
-
-CipherSphere demonstrates cryptographic concepts, including classical ciphers and AES/DES-related operations. The repository does not provide evidence of an independent cryptographic audit. Classical ciphers and DES are not suitable for protecting real information. The README now states the educational scope and warns against relying on the application to protect confidential data.
+CipherSphere is documented as an educational cryptography environment, not as an independently audited production cryptographic library. Classical ciphers and DES are not suitable for protecting real information.
 
 ## Licensing status
 
