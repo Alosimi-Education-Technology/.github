@@ -1,18 +1,20 @@
-# Alaosimi Education & Technology — Brand Guide
+# Alosimi Education & Technology — Brand Guide
 
 ## Official identity
 
-- **Display name:** Alaosimi Education & Technology
+- **Official display name:** Alosimi Education & Technology
 - **Arabic name:** العصيمي للتعليم والتقنية
-- **GitHub organization:** Alosimi-Education-Technology
-- **Founder:** Mohammed Ghaleb Alaosimi
-- **Ecosystem:** M.GH.AL
-- **Tagline:** Building Systems. Engineering with Purpose.
-- **Arabic tagline:** نبني الأنظمة، ونهندس بهدف.
+- **GitHub organization:** [Alosimi-Education-Technology](https://github.com/Alosimi-Education-Technology)
+- **Founder and maintainer:** Mohammed Ghaleb Alaosimi
+- **Parent ecosystem:** M.GH.AL Technology Ecosystem
+- **Required attribution:** Part of the M.GH.AL Technology Ecosystem
+- **Required authorship line:** Developed and maintained by Mohammed Ghaleb Alaosimi.
 
 ## Brand positioning
 
-An independent education and technology initiative focused on academic information systems, student information systems, university platforms, educational technology, learning management systems, and software engineering.
+An independent education and technology initiative focused on academic information systems, student information systems, campus software, educational technology, applied computing, and software engineering.
+
+The organization is part of the wider M.GH.AL Technology Ecosystem. Each repository retains its own project name, scope, contributors, and applicable intellectual-property terms.
 
 ## Color palette
 
@@ -32,11 +34,16 @@ An independent education and technology initiative focused on academic informati
 
 ## Writing and naming
 
-- Use **Alaosimi Education & Technology** as the display name.
+- Use **Alosimi Education & Technology** as the official display name.
 - Use **العصيمي للتعليم والتقنية** in Arabic-language contexts.
-- Use **M.GH.AL** when describing the wider technology ecosystem.
-- Describe this as an independent organization or initiative. Do not imply legal incorporation or accreditation unless independently established.
+- Use **M.GH.AL Technology Ecosystem** when describing the wider parent ecosystem.
+- Include **Part of the M.GH.AL Technology Ecosystem** where project-level ecosystem attribution is appropriate.
+- Include **Developed and maintained by Mohammed Ghaleb Alaosimi.** in organization-level attribution where authorship is appropriate.
+- Preserve every project's official name and independent identity.
+- Do not imply legal incorporation, academic accreditation, institutional adoption, exclusive ownership, or project completion unless supported by verifiable evidence.
+- Do not add personal contact details that have not been explicitly authorized.
 
-## Scope and organizational boundaries
+## Scope and intellectual-property boundaries
 
-This organization is for independent education and technology projects led by its founder. It is distinct from EduNivora, a shared organization, and must not imply sole ownership of EduNivora or its projects.
+The organization groups education and technology repositories under a shared identity. Its presence as repository owner does not, by itself, establish exclusive ownership of every contribution, dependency, asset, or third-party component. Preserve contributor attribution, upstream notices, and existing license terms. Record unresolved provenance or licensing questions instead of making assumptions.
+
