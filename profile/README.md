@@ -133,3 +133,18 @@ Alosimi Education & Technology is part of the wider M.GH.AL Technology Ecosystem
 *This profile describes an independent education and technology initiative. It does not claim legal incorporation, academic accreditation, institutional adoption, or production readiness without supporting evidence.*
 
 *يعرض هذا الملف مبادرة مستقلة للتعليم والتقنية، ولا يدعي وجود تسجيل قانوني أو اعتماد أكاديمي أو تبنٍ مؤسسي أو جاهزية إنتاجية دون أدلة داعمة.*
+
+## M.GH.AL Official Links | الروابط الرسمية الموحدة
+
+- **M.GH.AL Technology Ecosystem:** https://github.com/mghalaosimi-web
+- **Alaosimi Business Systems:** https://github.com/M-GH-AL-Business-Systems
+- **Alosimi Education & Technology:** https://github.com/Alosimi-Education-Technology
+- **Official Website:** https://mghalaosimi-web.vercel.app
+- **LinkedIn:** https://www.linkedin.com/in/mohammed-alaosimi-038155443/
+- **ORCID:** https://orcid.org/0009-0000-6007-3170
+- **Credly:** https://www.credly.com/users/mohammed-ghaleb-al-aosimi
+- **Instagram:** https://www.instagram.com/q_v94/
+- **TikTok:** https://www.tiktok.com/@m.gh.al.2006
+
+**Part of the M.GH.AL Technology Ecosystem**  
+**Developed and maintained by Mohammed Ghaleb Alaosimi.**
